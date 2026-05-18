@@ -1,0 +1,57 @@
+{
+  "rootNodes": ["artboard_1"],
+  "nodes": {
+    "artboard_1": {
+      "id": "artboard_1",
+      "type": "artboard",
+      "width": 1080,
+      "height": 1080,
+      "children": [
+        "headline",
+        "subtext",
+        "product",
+        "cta"
+      ]
+    },
+
+    "headline": {
+      "id": "headline",
+      "type": "text",
+      "x": 120,
+      "y": 150,
+      "width": 800,
+      "height": 120,
+      "data": { "content": "Luxury Comfort, Surprisingly Attainable" }
+    },
+
+    "subtext": {
+      "id": "subtext",
+      "type": "text",
+      "x": 180,
+      "y": 320,
+      "width": 700,
+      "height": 60,
+      "data": { "content": "Comfort that defines modern living." }
+    },
+
+    "product": {
+      "id": "product",
+      "type": "image",
+      "name": "Product.png",
+      "x": 100,
+      "y": 500,
+      "width": 880,
+      "height": 400
+    },
+
+    "cta": {
+      "id": "cta",
+      "type": "text",
+      "x": 300,
+      "y": 950,
+      "width": 500,
+      "height": 60,
+      "data": { "content": "Limited time offer" }
+    }
+  }
+}
